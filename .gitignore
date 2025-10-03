@@ -1,3 +1,6 @@
+# Frontend (React app - separate repository)
+tabletop-frontend/
+
 # Python
 __pycache__/
 *.py[cod]
